@@ -1,0 +1,631 @@
+[
+  {
+    "description": "  As a user\n  I want to navigate to the Agents page and create an agent\n  So that I can access agent creation options",
+    "elements": [
+      {
+        "description": "",
+        "id": "agents-page-navigation-and-agent-creation;navigate-to-agents-page-and-verify-agent-types",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Navigate to Agents page and verify agent types",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2367357999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "tests/step-definitions/common.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24348720582
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click AgentNavButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:5"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10006788166,
+              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click AgentCreateButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see ChatBotAgent, OpsAgent and OpenLiveAgent are visible",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:21"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1108705375
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "agents-page-navigation-and-agent-creation;agent-field-validation",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Agent field validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2393782166
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "I am on the login page",
+            "match": {
+              "location": "tests/step-definitions/common.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23576569292
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I click AgentNavButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:5"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10007485083,
+              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click AgentCreateButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I click ChatBotCreateButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:38"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I provide 60 characters in AgentNameField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the field validation message AgentNameValidation",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:54"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "I clear the field AgentNameField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:60"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I provide valid input \"AutomateAgent\" in AgentNameField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:67"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I provide input \"Test\" in Description",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:74"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I click ContinueButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:81"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 329866875
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "agents-page-navigation-and-agent-creation;create-and-publish-chatbot-agent",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Create and publish ChatBot agent",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2060690375
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 25,
+            "name": "I am on the login page",
+            "match": {
+              "location": "tests/step-definitions/common.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23128071959
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I click AgentNavButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:5"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10006729875,
+              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I click AgentCreateButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I click ChatBotCreateButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:38"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "I input random data on AgentNameField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:89"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "I input random data on Description",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:97"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "I click ContinueButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:81"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "I input random data in TaskNameField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:105"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "I input random data in PromptField",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:113"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "I click SaveButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 35,
+            "name": "I click ConfigurationButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:129"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "I enter random value in InputPreviewText",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:137"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 37,
+            "name": "I click SaveButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "I click PublishButton",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:145"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I click ChatBotPopUpURL",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:153"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "I provide \"Hi\" in ChatbotField in the new tab",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:169"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "I click ChatbotSubmit",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "I should see the ReplyMessage is shown",
+            "match": {
+              "location": "tests/step-definitions/agents.steps.js:195"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 308210165
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "agents-page-navigation-and-agent-creation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Agents Page Navigation and Agent Creation",
+    "tags": [],
+    "uri": "tests/features/agents.feature"
+  },
+  {
+    "description": "  As a user\n  I want to sign in to Talentship using Microsoft authentication\n  So that I can access the conversations page",
+    "elements": [
+      {
+        "description": "",
+        "id": "microsoft-sign-in-to-talentship;successful-microsoft-sign-in-flow",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successful Microsoft sign in flow",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1312461958
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:8"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 1855694292,
+              "error_message": "page.waitForTimeout: Target page, context or browser has been closed\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/signin.steps.js:11:19)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:34"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the conversations page",
+            "match": {
+              "location": "tests/step-definitions/signin.steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 1021791,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at CustomWorld.takeScreenshot (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/support/world.js:41:23)\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/support/hooks.js:22:16)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "microsoft-sign-in-to-talentship",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Microsoft Sign In to Talentship",
+    "tags": [],
+    "uri": "tests/features/signin.feature"
+  }
+]
