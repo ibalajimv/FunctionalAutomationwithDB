@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="8.035404999999999">
+<testsuite name="example.spec.ts" timestamp="2025-11-22T03:34:39.684Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.912" errors="0">
+<testcase name="sample test" classname="example.spec.ts" time="2.912">
+</testcase>
+</testsuite>
+</testsuites>
