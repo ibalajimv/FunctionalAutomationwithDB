@@ -2,7 +2,7 @@ const { Given, When, Then } = require('@cucumber/cucumber');
 const { expect } = require('@playwright/test');
 const BASE_URL = require('../config/baseUrl');
 const CREDENTIALS = require('../config/credentials');
-const SignInPage = require('../pages/SignInPage');
+const SignInPage = require('../pages/Signin');
 const MicrosoftAuthPage = require('../pages/MicrosoftAuthPage');
 
 Given('I open the Talentship URL', async function() {
@@ -56,19 +56,19 @@ When('I click Yes on the next page', async function() {
   }
 });
 
-Then('I should be redirected to the conversations page', async function() {
+Then('I should be redirected to the reports page', async function() {
   await this.page.waitForTimeout(5000);
   
   try {
-    await this.page.waitForURL(url => url.includes('/conversations'), { timeout: 30000 });
+    await this.page.waitForURL(url => url.includes('/reports'), { timeout: 30000 });
   } catch (error) {
     const currentUrl = this.page.url();
-    if (!currentUrl.includes('/conversations')) {
+    if (!currentUrl.includes('/reports')) {
       await this.page.screenshot({ path: 'test-results/screenshots/redirect-failed.png' });
-      throw new Error(`Expected /conversations in URL but got: ${currentUrl}`);
+      throw new Error(`Expected /reports in URL but got: ${currentUrl}`);
     }
   }
   
   const finalUrl = this.page.url();
-  expect(finalUrl).toContain('talentship.test.octonomy.ai/conversations');
+  expect(finalUrl).toContain('/reports');
 });

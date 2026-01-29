@@ -1,7 +1,10 @@
 const config = {
   default: {
     require: [
-      'tests/step-definitions/**/*.js',
+      'tests/step-definitions/AccessManagement.Steps.js',
+      'tests/step-definitions/Agents.Steps.js',
+      'tests/step-definitions/Database.Steps.js',
+      'tests/step-definitions/Signin.Steps.js',
       'tests/support/**/*.js'
     ],
     paths: ['tests/features/**/*.feature'],

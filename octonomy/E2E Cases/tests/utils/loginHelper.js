@@ -1,6 +1,6 @@
 const BASE_URL = require('../config/baseUrl');
 const CREDENTIALS = require('../config/credentials');
-const SignInPage = require('../pages/SignInPage');
+const SignInPage = require('../pages/Signin');
 const MicrosoftAuthPage = require('../pages/MicrosoftAuthPage');
 
 /**

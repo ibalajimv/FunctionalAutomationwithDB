@@ -9,4 +9,4 @@ Feature: Microsoft Sign In to Talentship
     And I enter email and click next
     And I enter password and click next
     And I click Yes on the next page
-    Then I should be redirected to the conversations page
+    Then I should be redirected to the reports page

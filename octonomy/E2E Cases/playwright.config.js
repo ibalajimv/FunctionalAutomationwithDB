@@ -15,6 +15,7 @@ module.exports = defineConfig({
     baseURL: process.env.BASE_URL || 'https://talentship.test.octonomy.ai',
     actionTimeout: 30000,
     navigationTimeout: 30000,
+    headless: false,
   },
   projects: [
     {

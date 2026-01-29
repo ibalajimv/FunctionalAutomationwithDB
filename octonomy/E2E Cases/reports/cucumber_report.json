@@ -1,73 +1,137 @@
 [
   {
-    "description": "  As a user\n  I want to navigate to the Agents page and create an agent\n  So that I can access agent creation options",
+    "description": "  As a user\n  I want to manage access\n  So that I can control permissions",
     "elements": [
       {
         "description": "",
-        "id": "agents-page-navigation-and-agent-creation;navigate-to-agents-page-and-verify-agent-types",
+        "id": "access-management;navigate-to-access-management-page",
         "keyword": "Scenario",
-        "line": 6,
-        "name": "Navigate to Agents page and verify agent types",
+        "line": 14,
+        "name": "Navigate to access management page",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2367357999
+              "duration": 1859004958
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
             "line": 7,
-            "name": "I am on the login page",
+            "name": "I open the Talentship URL",
             "match": {
-              "location": "tests/step-definitions/common.steps.js:4"
+              "location": "tests/step-definitions/Signin.Steps.js:8"
             },
             "result": {
               "status": "passed",
-              "duration": 24348720582
+              "duration": 2923455041
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 8,
-            "name": "I click AgentNavButton",
+            "name": "I click the Microsoft login button",
             "match": {
-              "location": "tests/step-definitions/agents.steps.js:5"
+              "location": "tests/step-definitions/Signin.Steps.js:14"
             },
             "result": {
-              "status": "failed",
-              "duration": 10006788166,
-              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
+              "status": "passed",
+              "duration": 4119797707
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 9,
-            "name": "I click AgentCreateButton",
+            "name": "I enter email and click next",
             "match": {
-              "location": "tests/step-definitions/agents.steps.js:13"
+              "location": "tests/step-definitions/Signin.Steps.js:22"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 2783028375
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3227908915
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5548541625
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 10,
-            "name": "I should see ChatBotAgent, OpsAgent and OpenLiveAgent are visible",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
             "match": {
-              "location": "tests/step-definitions/agents.steps.js:21"
+              "location": "tests/step-definitions/Signin.Steps.js:59"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 5006150792
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1677875
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I navigate to access management",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 136773917
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I should see access options",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 972611292
             }
           },
           {
@@ -75,7 +139,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1108705375
+              "duration": 136957916
             }
           }
         ],
@@ -84,56 +148,402 @@
       },
       {
         "description": "",
-        "id": "agents-page-navigation-and-agent-creation;agent-field-validation",
+        "id": "access-management;navigate-to-access-management-page",
         "keyword": "Scenario",
-        "line": 12,
-        "name": "Agent field validation",
+        "line": 19,
+        "name": "Navigate to access management page",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2393782166
+              "duration": 1173755208
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 13,
-            "name": "I am on the login page",
+            "line": 7,
+            "name": "I open the Talentship URL",
             "match": {
-              "location": "tests/step-definitions/common.steps.js:4"
+              "location": "tests/step-definitions/Signin.Steps.js:8"
             },
             "result": {
               "status": "passed",
-              "duration": 23576569292
+              "duration": 2950797541
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 14,
-            "name": "I click AgentNavButton",
+            "line": 8,
+            "name": "I click the Microsoft login button",
             "match": {
-              "location": "tests/step-definitions/agents.steps.js:5"
+              "location": "tests/step-definitions/Signin.Steps.js:14"
             },
             "result": {
-              "status": "failed",
-              "duration": 10007485083,
-              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
+              "status": "passed",
+              "duration": 4092599083
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 15,
-            "name": "I click AgentCreateButton",
+            "line": 9,
+            "name": "I enter email and click next",
             "match": {
-              "location": "tests/step-definitions/agents.steps.js:13"
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2758358457
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3268641416
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5710212500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5003463165
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 20,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1727207
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I navigate to access management",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 144132209
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "I should see access options",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 871502667
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 103053540
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "access-management;verify-the-search-functionality-in-the-access-management-page",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Verify the Search functionality in the Access Management page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1066124583
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2863499292
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3666538708
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2768346666
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3307255707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5658391624
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5002863458
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 25,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1152875
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I navigate to the Access Management page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 152374292
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I enter \"Balaji Manthala vijayakumar\" in the search box",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1526596832
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "I should see \"Balaji Manthala vijayakumar\" displayed in the access management table",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:30"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5009166417,
+              "error_message": "Error: expect(locator).toContainText(expected) failed\n\nLocator: locator('//p[@data-testid=\\'name-text\\']')\nExpected substring: \"Balaji Manthala vijayakumar\"\nReceived string:    \"Balaji Manthala Vijayakumar\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for locator('//p[@data-testid=\\'name-text\\']')\n    9 × locator resolved to <p data-truncate=\"end\" data-testid=\"name-text\" class=\"mantine-focus-auto my-r5q32f name-cells_nameText__jX8sw m_b6d8b162 mantine-Text-root\">Balaji Manthala Vijayakumar</p>\n      - unexpected value \"Balaji Manthala Vijayakumar\"\n\n    at Proxy.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/node_modules/playwright/lib/matchers/expect.js:224:24)\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/step-definitions/AccessManagement.Steps.js:32:29)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 206272166
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "access-management",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Access Management",
+    "tags": [],
+    "uri": "tests/features/AccessManagement.feature"
+  },
+  {
+    "description": "  As a user\n  I want to navigate to the Agents page and initiate agent creation\n  So that I can view all available agent types",
+    "elements": [
+      {
+        "description": "",
+        "id": "agents-page-navigation-and-agent-creation;navigate-to-agents-page-and-verify-available-agent-types",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Navigate to Agents page and verify available agent types",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1127386666
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship application",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
             },
             "result": {
               "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter a valid email and click Next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter a valid password and click Next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I confirm the sign-in by clicking Yes",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the Reports page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I navigate to the Agents page",
+            "result": {
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -141,90 +551,39 @@
             "arguments": [],
             "keyword": "And ",
             "line": 16,
-            "name": "I click ChatBotCreateButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:38"
-            },
+            "name": "I click the Create Agent button",
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
           {
-            "arguments": [],
-            "keyword": "And ",
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "ChatBot Agent"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Ops Agent"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "OpenLive Agent"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
             "line": 17,
-            "name": "I provide 60 characters in AgentNameField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:46"
-            },
+            "name": "I should see the following agent types:",
             "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 18,
-            "name": "I should see the field validation message AgentNameValidation",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:54"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 19,
-            "name": "I clear the field AgentNameField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:60"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 20,
-            "name": "I provide valid input \"AutomateAgent\" in AgentNameField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:67"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 21,
-            "name": "I provide input \"Test\" in Description",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:74"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 22,
-            "name": "I click ContinueButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:81"
-            },
-            "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -233,269 +592,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 329866875
-            }
-          }
-        ],
-        "tags": [],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "agents-page-navigation-and-agent-creation;create-and-publish-chatbot-agent",
-        "keyword": "Scenario",
-        "line": 24,
-        "name": "Create and publish ChatBot agent",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 2060690375
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 25,
-            "name": "I am on the login page",
-            "match": {
-              "location": "tests/step-definitions/common.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 23128071959
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 26,
-            "name": "I click AgentNavButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:5"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 10006729875,
-              "error_message": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('//p[contains(@class,\\'navigation-link_\\')][normalize-space()=\\'Agents\\']') to be visible\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/agents.steps.js:7:24)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 27,
-            "name": "I click AgentCreateButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:13"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 28,
-            "name": "I click ChatBotCreateButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:38"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 29,
-            "name": "I input random data on AgentNameField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:89"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 30,
-            "name": "I input random data on Description",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:97"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 31,
-            "name": "I click ContinueButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:81"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 32,
-            "name": "I input random data in TaskNameField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:105"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 33,
-            "name": "I input random data in PromptField",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:113"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 34,
-            "name": "I click SaveButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:121"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 35,
-            "name": "I click ConfigurationButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:129"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 36,
-            "name": "I enter random value in InputPreviewText",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:137"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 37,
-            "name": "I click SaveButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:121"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 38,
-            "name": "I click PublishButton",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:145"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 39,
-            "name": "I click ChatBotPopUpURL",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:153"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 40,
-            "name": "I provide \"Hi\" in ChatbotField in the new tab",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:169"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 41,
-            "name": "I click ChatbotSubmit",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:182"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 42,
-            "name": "I should see the ReplyMessage is shown",
-            "match": {
-              "location": "tests/step-definitions/agents.steps.js:195"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 308210165
+              "duration": 109433624
             }
           }
         ],
@@ -508,7 +605,2992 @@
     "keyword": "Feature",
     "name": "Agents Page Navigation and Agent Creation",
     "tags": [],
-    "uri": "tests/features/agents.feature"
+    "uri": "tests/features/Agents.feature"
+  },
+  {
+    "description": "  As a user\n  I want to interact with the chatbot\n  So that I can get responses",
+    "elements": [
+      {
+        "description": "",
+        "id": "chatbot;chat-with-bot",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Chat with bot",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1051382542
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3364117125
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4044161707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2778821124
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3298968041
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5786706417
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5002275334
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1171750
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I send a message to the chatbot",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I should receive a response",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144199499
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "chatbot",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "ChatBot",
+    "tags": [],
+    "uri": "tests/features/ChatBot.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-clicking-the-'x'-closes-the-widget-and-displays-default-launcher-icon",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Verify if clicking the 'X' closes the widget and displays default launcher icon",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1109934542
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User has access to a site with the chat widget enabled",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "The chat widget is open",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the close icon of the widget",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "The widget should close successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "The default launcher icon should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 106683665
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-the-send-button-is-visible-next-to-the-text-input-field",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Verify if the send button is visible next to the text input field",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 972850540
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "User is on a webpage where the chat widget is available",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "The chat widget is opened",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The send button should be visible next to the text input field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 113622125
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-validation-and-error-messages-are-shown-correctly-for-empty-input",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify if validation and error messages are shown correctly for empty input",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1003731707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "The chat widget is open",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click the send button without entering any text",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "A validation or error message should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "The message should indicate that input is required",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 108733833
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-the-preview-text-dynamically-updates-when-modified",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Verify if the preview text dynamically updates when modified",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 834224707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "The agent used in the widget has a configurable preview text",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "The chat widget is available",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "I update the preview text configuration",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "The updated preview text should be displayed dynamically in the widget",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 179498458
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-clicking-the-arrow-icon-toggles-between-expanded-and-collapsed-widget-states",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "Verify if clicking the arrow icon toggles between expanded and collapsed widget states",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 913635625
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 28,
+            "name": "The chat widget is available on the webpage",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 29,
+            "name": "I click on the arrow icon",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "The widget should collapse",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 31,
+            "name": "I click on the arrow icon again",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "The widget should expand",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 104816999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-chat-widget-opens-on-clicking-the-launcher-icon",
+        "keyword": "Scenario",
+        "line": 34,
+        "name": "Verify if chat widget opens on clicking the launcher icon",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 923761792
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 35,
+            "name": "The chat widget launcher icon is visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 36,
+            "name": "I click on the launcher icon",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 37,
+            "name": "The chat widget should open successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 105755958
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-user-can-type-text-into-the-chat-input-field",
+        "keyword": "Scenario",
+        "line": 39,
+        "name": "Verify if user can type text into the chat input field",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1233367208
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 40,
+            "name": "The chat widget is open",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "I type text into the chat input field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "The entered text should be visible in the input field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 131023917
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-sent-message-appears-in-the-chat-window",
+        "keyword": "Scenario",
+        "line": 44,
+        "name": "Verify if sent message appears in the chat window",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1189659374
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 45,
+            "name": "The chat widget is open",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 46,
+            "name": "I have entered a message in the input field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 47,
+            "name": "I click the send button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 48,
+            "name": "The message should appear in the chat conversation area",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 125931291
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-widget-ui-loads-correctly-on-page-refresh",
+        "keyword": "Scenario",
+        "line": 50,
+        "name": "Verify if widget UI loads correctly on page refresh",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1136620916
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 51,
+            "name": "The chat widget is enabled on the webpage",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 52,
+            "name": "I refresh the page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 53,
+            "name": "The widget should load correctly without UI issues",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 191019249
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "chat-widget-–-ui-and-behaviour-validation;verify-if-chat-widget-is-responsive-across-screen-sizes",
+        "keyword": "Scenario",
+        "line": 55,
+        "name": "Verify if chat widget is responsive across screen sizes",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1129547917
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 56,
+            "name": "The chat widget is available",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 57,
+            "name": "I resize the browser window or switch to a different screen size",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 58,
+            "name": "The widget should remain usable and responsive",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 122807332
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "chat-widget-–-ui-and-behaviour-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Chat Widget – UI and Behaviour Validation",
+    "tags": [],
+    "uri": "tests/features/ChatWidget.feature"
+  },
+  {
+    "description": "  This feature validates listing, creation, update, deletion,\n  and visibility of tools under HTTP and Shared tabs.",
+    "elements": [
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-http-tab-contains-only-custom-http-tools",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Verify HTTP tab contains only custom HTTP tools",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1159598749
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the HTTP tab should be highlighted",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "only HTTP connectors should be listed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "shared connectors and tools should not be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 115431915
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-tool-card-details-in-http-tab",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify tool card details in HTTP tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1203782083
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "each tool card should display connector name",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "tool name should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "tool description should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "HTTP method should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "ellipsis menu should be available",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "View Details button should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 113702125
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-ellipsis-menu-options-in-http-tool-card",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Verify ellipsis menu options in HTTP tool card",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1123408499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "I click on the ellipsis menu of a tool card",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "Delete option should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 145128499
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-view-details-navigation-from-http-tool-card",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "Verify View Details navigation from HTTP tool card",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1140405041
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "I click on View Details button of a tool",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "I should be navigated to the tool details page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 124224166
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-delete-confirmation-modal-for-http-tool",
+        "keyword": "Scenario",
+        "line": 34,
+        "name": "Verify delete confirmation modal for HTTP tool",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1184848915
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "I click on the ellipsis menu of a tool card",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 37,
+            "name": "I click on Delete",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "a confirmation modal should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 143349125
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-delete-modal-when-http-tool-is-in-use",
+        "keyword": "Scenario",
+        "line": 40,
+        "name": "Verify delete modal when HTTP tool is in use",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1144470499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "I attempt to delete an HTTP tool that is in use",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "delete option should be disabled",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 43,
+            "name": "consuming tasks should be listed in the modal",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 130726333
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-delete-modal-when-http-tool-is-not-mapped-to-any-task",
+        "keyword": "Scenario",
+        "line": 45,
+        "name": "Verify delete modal when HTTP tool is not mapped to any task",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1091361999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 46,
+            "name": "I attempt to delete an unused HTTP tool",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 47,
+            "name": "confirm and cancel buttons should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I confirm deletion",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "the tool should be deleted",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 50,
+            "name": "I should be redirected to the overview page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 245587040
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-cancel-deletion-of-http-tool",
+        "keyword": "Scenario",
+        "line": 52,
+        "name": "Verify cancel deletion of HTTP tool",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1046029874
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 53,
+            "name": "I attempt to delete an HTTP tool",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 54,
+            "name": "I click on Cancel",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 55,
+            "name": "the tool should not be deleted",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 56,
+            "name": "I should be redirected to the overview page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 239140541
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;create-a-new-custom-http-tool",
+        "keyword": "Scenario",
+        "line": 58,
+        "name": "Create a new custom HTTP tool",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1122636166
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 59,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 60,
+            "name": "I click on the Create button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 61,
+            "name": "the create tool modal should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 62,
+            "name": "Tool Name field should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 63,
+            "name": "Tool Description field should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 64,
+            "name": "Add Connector option should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 128214959
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;save-custom-http-tool-as-draft",
+        "keyword": "Scenario",
+        "line": 66,
+        "name": "Save custom HTTP tool as draft",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1206885875
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 67,
+            "name": "I provide valid tool name and description",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 68,
+            "name": "I click on Continue",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 69,
+            "name": "I should be navigated to the tool details page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 70,
+            "name": "the tool should be saved as draft",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111820541
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-default-values-in-http-tool-details-page",
+        "keyword": "Scenario",
+        "line": 72,
+        "name": "Verify default values in HTTP tool details page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1234996792
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 73,
+            "name": "the entered tool details should be prefilled",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 74,
+            "name": "HTTP method should be defaulted to GET",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 126094666
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;change-http-method-to-post",
+        "keyword": "Scenario",
+        "line": 76,
+        "name": "Change HTTP method to POST",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1020557500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 77,
+            "name": "I change the HTTP method to POST",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 78,
+            "name": "POST method should be selected successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 147690666
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;configure-post-request-details",
+        "keyword": "Scenario",
+        "line": 80,
+        "name": "Configure POST request details",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1097023124
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 81,
+            "name": "I provide a valid endpoint URL",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 82,
+            "name": "I provide valid request body and parameters",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 83,
+            "name": "I click on Save and Activate",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 84,
+            "name": "the tool should be created successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 85,
+            "name": "I should be redirected to the overview page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 162017875
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-newly-created-http-tool-availability",
+        "keyword": "Scenario",
+        "line": 87,
+        "name": "Verify newly created HTTP tool availability",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1135165042
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 88,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 89,
+            "name": "the newly created tool should be listed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 244995666
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;update-existing-custom-http-tool",
+        "keyword": "Scenario",
+        "line": 91,
+        "name": "Update existing custom HTTP tool",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1098286209
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 92,
+            "name": "I switch to the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 93,
+            "name": "I click on View Details of an existing tool",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 94,
+            "name": "tool details page should display prefilled data",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 125422208
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;modify-http-tool-method-and-save",
+        "keyword": "Scenario",
+        "line": 96,
+        "name": "Modify HTTP tool method and save",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1172266209
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 97,
+            "name": "I update the HTTP method to GET",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 98,
+            "name": "Save button should be enabled",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 99,
+            "name": "I click on Save",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 100,
+            "name": "the tool details should be updated",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 101,
+            "name": "I should be redirected to the overview page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 128097207
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-shared-tab-contains-only-common-tools",
+        "keyword": "Scenario",
+        "line": 103,
+        "name": "Verify Shared tab contains only common tools",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1293362833
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 104,
+            "name": "the Shared tab should be active by default",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 105,
+            "name": "only common connectors should be listed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 106,
+            "name": "custom HTTP connectors should not be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 117135874
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-page-–-http-and-shared-tabs-validation;verify-tool-card-details-in-shared-tab",
+        "keyword": "Scenario",
+        "line": 108,
+        "name": "Verify tool card details in Shared tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1024867833
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I login to Octonomony with valid SSO",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 109,
+            "name": "each shared tool card should display connector name",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 110,
+            "name": "tool name should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 111,
+            "name": "tool description should be visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 112,
+            "name": "View More option should be shown for lengthy descriptions",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 113,
+            "name": "HTTP method should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 156771624
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "tools-page-–-http-and-shared-tabs-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Tools Page – HTTP and Shared Tabs Validation",
+    "tags": [],
+    "uri": "tests/features/Connectors.feature"
+  },
+  {
+    "description": "  As a user\n  I want to manage conversations\n  So that I can view and interact with chats",
+    "elements": [
+      {
+        "description": "",
+        "id": "conversations;view-conversations",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "View conversations",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1230528416
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3342077916
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3953236707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2766922583
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3286770250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5685129457
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5003005208
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 768957
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I select a conversation",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I should see the conversation details",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1033414583
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "conversations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Conversations",
+    "tags": [],
+    "uri": "tests/features/Conversations.feature"
+  },
+  {
+    "description": "  As a user\n  I want to view insights\n  So that I can analyze data",
+    "elements": [
+      {
+        "description": "",
+        "id": "insights;view-insights",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "View insights",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2183361541
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3341473291
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4158801833
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2770812624
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3144363832
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5540814000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5004032707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1966709
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I navigate to insights",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I should see insights data",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 99384708
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "insights",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Insights",
+    "tags": [],
+    "uri": "tests/features/Insights.feature"
+  },
+  {
+    "description": "  As a user\n  I want to manage knowledge base\n  So that I can store and retrieve information",
+    "elements": [
+      {
+        "description": "",
+        "id": "knowledge-base;manage-knowledge-base",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Manage knowledge base",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1207981166
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4119026791
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3357056375
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2765380584
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3175335541
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5545855916
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5005157666
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2549667
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I add to knowledge base",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the information should be stored",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 110682083
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "knowledge-base",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Knowledge Base",
+    "tags": [],
+    "uri": "tests/features/KnowledgeBase.feature"
+  },
+  {
+    "description": "  As a user\n  I want to authenticate using Microsoft\n  So that I can access the application",
+    "elements": [
+      {
+        "description": "",
+        "id": "microsoft-authentication;successful-microsoft-login",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successful Microsoft login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 962304749
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter valid email and click next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter valid password and click next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the consent page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be logged in successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 93434875
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "microsoft-authentication;failed-microsoft-login-with-wrong-password",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Failed Microsoft login with wrong password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1118599125
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the login page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I enter valid email and click next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I enter invalid password and click next",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I should see an error message",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 157319249
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "microsoft-authentication",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Microsoft Authentication",
+    "tags": [],
+    "uri": "tests/features/MicrosoftAuth.feature"
   },
   {
     "description": "  As a user\n  I want to sign in to Talentship using Microsoft authentication\n  So that I can access the conversations page",
@@ -525,7 +3607,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1312461958
+              "duration": 1089986874
             }
           },
           {
@@ -534,12 +3616,11 @@
             "line": 7,
             "name": "I open the Talentship URL",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:8"
+              "location": "tests/step-definitions/Signin.Steps.js:8"
             },
             "result": {
-              "status": "failed",
-              "duration": 1855694292,
-              "error_message": "page.waitForTimeout: Target page, context or browser has been closed\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/step-definitions/signin.steps.js:11:19)"
+              "status": "passed",
+              "duration": 3155294833
             }
           },
           {
@@ -548,11 +3629,11 @@
             "line": 8,
             "name": "I click the Microsoft login button",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:14"
+              "location": "tests/step-definitions/Signin.Steps.js:14"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 4168365999
             }
           },
           {
@@ -561,11 +3642,11 @@
             "line": 9,
             "name": "I enter email and click next",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:22"
+              "location": "tests/step-definitions/Signin.Steps.js:22"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 2794773582
             }
           },
           {
@@ -574,11 +3655,11 @@
             "line": 10,
             "name": "I enter password and click next",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:34"
+              "location": "tests/step-definitions/Signin.Steps.js:34"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 3854024708
             }
           },
           {
@@ -587,33 +3668,32 @@
             "line": 11,
             "name": "I click Yes on the next page",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:46"
+              "location": "tests/step-definitions/Signin.Steps.js:46"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 5708487750
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 12,
-            "name": "I should be redirected to the conversations page",
+            "name": "I should be redirected to the reports page",
             "match": {
-              "location": "tests/step-definitions/signin.steps.js:59"
+              "location": "tests/step-definitions/Signin.Steps.js:59"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 5003398958
             }
           },
           {
             "keyword": "After",
             "hidden": true,
             "result": {
-              "status": "failed",
-              "duration": 1021791,
-              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at CustomWorld.takeScreenshot (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/support/world.js:41:23)\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Cypress Automation/octonomy/octonomy/tests/support/hooks.js:22:16)"
+              "status": "passed",
+              "duration": 100309083
             }
           }
         ],
@@ -626,6 +3706,1288 @@
     "keyword": "Feature",
     "name": "Microsoft Sign In to Talentship",
     "tags": [],
-    "uri": "tests/features/signin.feature"
+    "uri": "tests/features/Signin.feature"
+  },
+  {
+    "description": "  As a user\n  I want to create and configure tasks\n  So that I can set up automated workflows",
+    "elements": [
+      {
+        "description": "",
+        "id": "task-management;create-a-new-task",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Create a new task",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1121213124
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3290353790
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4686284292
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2784081791
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3274244249
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5667859584
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5003839040
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "I am on the reports page",
+            "match": {
+              "location": "tests/step-definitions/AccessManagement.Steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1137125
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I navigate to the task creation page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I enter task name and description",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I select a tool from shared connectors",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I configure knowledge base settings",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I set LLM strategy",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I save the task",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "the task should be created successfully",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 217147082
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "task-management;attach-file-to-task",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Attach file to task",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1094192708
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2943846542
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3841821499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2767607041
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3780596292
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5659114250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5002382375
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 25,
+            "name": "I have a task open",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I click to attach a file",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I select a file to upload",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "the file should be attached to the task",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116839542
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "task-management",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Task Management",
+    "tags": [],
+    "uri": "tests/features/Task.feature"
+  },
+  {
+    "description": "  This feature validates HTTP tools listing, visibility, search, pagination,\n  and tool detail navigation in the Tools module.",
+    "elements": [
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-the-http-tab-contains-only-the-custom-tools",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify the HTTP tab contains only the custom tools",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 983937166
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2933045458
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3678809915
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2774305374
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3267978624
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 1638139250,
+              "error_message": "page.waitForTimeout: Target page, context or browser has been closed\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/step-definitions/Signin.Steps.js:47:19)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the HTTP tab should be highlighted",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I should see only the custom HTTP tools listed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "shared connectors and tools should not be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 2406417,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at CustomWorld.takeScreenshot (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/support/world.js:52:23)\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/support/hooks.js:22:16)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-the-tool-card-in-the-http-tab",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Verify the tool card in the HTTP tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1535351208
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 1512680875,
+              "error_message": "page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://talentship.test.octonomy.ai/\", waiting until \"load\"\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/step-definitions/Signin.Steps.js:9:19)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the HTTP tab should be highlighted",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I should see a tool card displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "the tool card should contain tool name",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "the tool card should contain description",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "the tool card should contain created by information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 1067874,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at CustomWorld.takeScreenshot (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/support/world.js:52:23)\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/support/hooks.js:22:16)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-clicking-a-tool-card-opens-the-tool-details-page",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "Verify clicking a tool card opens the tool details page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1182839666
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2799098291
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4346307083
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2766857249
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3800121874
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7994196541
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5002778707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 28,
+            "name": "I click on a tool card",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "the tool details page should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "the tool information should match the selected tool",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 85752749
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-search-functionality-in-the-http-tools-tab",
+        "keyword": "Scenario",
+        "line": 32,
+        "name": "Verify search functionality in the HTTP tools tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 846946582
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3014267250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 97092524708,
+              "error_message": "Error: function timed out, ensure the promise resolves within 60000 milliseconds\n    at Timeout.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/node_modules/@cucumber/cucumber/lib/time.js:64:20)\n    at listOnTimeout (node:internal/timers:569:17)\n    at process.processTimers (node:internal/timers:512:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 33,
+            "name": "I enter a valid tool name in the search field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "only matching HTTP tools should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1555590957
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-no-results-message-for-invalid-search-in-http-tab",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "Verify no results message for invalid search in HTTP tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 787749625
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 172482999,
+              "error_message": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://talentship.test.octonomy.ai/\nCall log:\n  - navigating to \"https://talentship.test.octonomy.ai/\", waiting until \"load\"\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/step-definitions/Signin.Steps.js:9:19)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "I enter an invalid tool name in the search field",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "I should see a no results found message",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 153167375
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "tools-–-http-tab-functionality-validation;verify-pagination-in-the-http-tools-tab",
+        "keyword": "Scenario",
+        "line": 40,
+        "name": "Verify pagination in the HTTP tools tab",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 741132250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I open the Talentship URL",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:8"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 169494875,
+              "error_message": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://talentship.test.octonomy.ai/\nCall log:\n  - navigating to \"https://talentship.test.octonomy.ai/\", waiting until \"load\"\n\n    at CustomWorld.<anonymous> (/Users/balajimanthala/Desktop/Playwright Automation/octonomy/E2E Cases/tests/step-definitions/Signin.Steps.js:9:19)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I click the Microsoft login button",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:14"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter email and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I enter password and click next",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:34"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click Yes on the next page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:46"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should be redirected to the reports page",
+            "match": {
+              "location": "tests/step-definitions/Signin.Steps.js:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I navigate to the Tools page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click on the HTTP tab",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "I navigate using pagination controls",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "the HTTP tools list should update accordingly",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 134163917
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "tools-–-http-tab-functionality-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Tools – HTTP Tab Functionality Validation",
+    "tags": [],
+    "uri": "tests/features/Tools.feature"
   }
 ]

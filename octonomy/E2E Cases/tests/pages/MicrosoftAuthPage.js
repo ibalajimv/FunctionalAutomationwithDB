@@ -1,20 +1,8 @@
-class MicrosoftAuthPage {
+const MicrosoftAuthPage = {
+  emailInput: "//input[@type='email']",
+  passwordInput: "//input[@name='passwd']",
+  nextButton: "input[type='submit']",
+  yesButton: "//input[@value='Yes']"
+};
 
-emailInput() {
-  return cy.xpath("//input[@type='email']");
-}
-
-passwordInput() {
-  return cy.xpath("//input[@name='passwd']");
-}
-
-nextButton() {
-  return cy.get("input[type='submit']");
-}
-
-yesButton() {
-  return cy.xpath("//input[@value='Yes']");
-}
-
-}
 module.exports = MicrosoftAuthPage;

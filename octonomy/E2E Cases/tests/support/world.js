@@ -13,7 +13,7 @@ class CustomWorld extends World {
   async initBrowser() {
     let browserType;
     let launchOptions = {
-      headless: process.env.HEADLESS !== 'false',
+      headless: false,
       slowMo: 100
     };
     
